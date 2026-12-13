@@ -1,11 +1,18 @@
 # CHANGELOG - سجل تغييرات KVR-DOCS
 
 ## [Unreleased]
-- اضافة 05-OPERATIONS + OWNERS + CHANGELOG
+- تحديث README و CHANGELOG بعد تقسيم MEMORY
+
+## [v1.3.0] - 2026-12-13
+- تقسيم MEMORY لـ 3 طبقات: WORKING (11) + EPISODIC (11) + LONG-TERM (107) + فهرس MEMORY.md (17)
+- القاعدة: VISION + ARCHITECTURE = ملف واحد، MEMORY = 3 طبقات
+
+## [v1.2.0] - 2026-12-13
+- اضافة README + OPERATIONS + CHANGELOG + OWNERS
 
 ## [v1.1.0] - 2026-12-13
-- توحيد VISION: 618 سطر (VISION + PROJECT_VISION + CONSTITUTION + PITCH + PROFILE)
-- توحيد ARCHITECTURE: 2018 سطر (5 ملفات + Runtime)
+- توحيد VISION: 618 سطر
+- توحيد ARCHITECTURE: 2018 سطر
 
 ## [v1.0.0] - 2026-12-13
 - انشاء KVR-DOCS: Vision + Architecture + Governance + Memory + master-context (7844 سطر)
