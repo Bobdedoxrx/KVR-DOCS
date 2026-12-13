@@ -1,0 +1,42 @@
+[
+  {
+    "factory": "مصنع النور - بنها",
+    "factory_city": "بنها",
+    "factory_type": "بلاستيك",
+    "distributor": "موزع القاهرة الكبير",
+    "dist_city": "القاهرة",
+    "score": 95,
+    "status": "MATCHED",
+    "matched_at": 1797203120
+  },
+  {
+    "factory": "مصنع النور - بنها",
+    "factory_city": "بنها",
+    "factory_type": "بلاستيك",
+    "distributor": "موزع بنها الأول",
+    "dist_city": "بنها",
+    "score": 110,
+    "status": "MATCHED",
+    "matched_at": 1797203120
+  },
+  {
+    "factory": "مصنع الأمل - القاهرة",
+    "factory_city": "القاهرة",
+    "factory_type": "مواد غذائية",
+    "distributor": "موزع القاهرة الكبير",
+    "dist_city": "القاهرة",
+    "score": 110,
+    "status": "MATCHED",
+    "matched_at": 1797203120
+  },
+  {
+    "factory": "مصنع الأمل - القاهرة",
+    "factory_city": "القاهرة",
+    "factory_type": "مواد غذائية",
+    "distributor": "موزع بنها الأول",
+    "dist_city": "بنها",
+    "score": 85,
+    "status": "MATCHED",
+    "matched_at": 1797203120
+  }
+]

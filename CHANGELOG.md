@@ -20,3 +20,9 @@
 ## v1.3.1 - 14 Dec 2026
 - feat: consume_approval() implemented in Kernel - 3/3 tests passed
 - fix: Deadlock A2/A3 resolved via ALREADY_CONSUMED check
+
+## v1.5.0 - 14 Dec 2026 - KVRAT.ai ACTIVE 10/10
+- feat: add_distributor - 2 موزعين + DUPLICATE protection
+- feat: match_factory_to_distributor - 4 مطابقات Score 85-110
+- feat: KVRAT.ai كاملة - Factory + Distributor + Matching
+- docs: README KVRAT.ai + WORKING updated
