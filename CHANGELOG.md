@@ -16,3 +16,7 @@
 
 ## [v1.0.0] - 2026-12-13
 - انشاء KVR-DOCS: Vision + Architecture + Governance + Memory + master-context (7844 سطر)
+
+## v1.3.1 - 14 Dec 2026
+- feat: consume_approval() implemented in Kernel - 3/3 tests passed
+- fix: Deadlock A2/A3 resolved via ALREADY_CONSUMED check

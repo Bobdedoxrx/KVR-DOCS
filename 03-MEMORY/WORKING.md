@@ -1,11 +1,6 @@
-# WORKING - الذاكرة القريبة - بتتحدث كل جلسة
-
-## اللي شغال عليه دلوقتي
-- KVR-DOCS: توحيد VISION (618) + ARCHITECTURE (2018) + OPERATIONS + CHANGELOG + OWNERS + README - تم
-- الخطوة الجاية: تقسيم MEMORY لـ 3 طبقات
-
-## اخر قرار
-- MEMORY = 3 طبقات + فهرس، مش ملف واحد
-
-## ملاحظات الجلسة
-- (اكتب هنا أي حاجة مؤقتة)
+# WORKING - الجلسة الحالية
+- التاريخ: 14 Dec 2026
+- الحالة: Kernel شغال - consume_approval() 3/3 passed
+- الكوميت: 72efb9c
+- الجاي: نقل نفس الدالة لـ Job Manager + Executor
+- القاعدة: VISION + ARCHITECTURE = ملف واحد، MEMORY = 3 طبقات

@@ -69,7 +69,7 @@
 ### مشكلات وفجوات مثبتة - من A0 تكميلي
 - Governance: PROPOSED / NOT ACTIVATED
 - Phase 08.2b: IMPLEMENTATION BLOCKED - لا A3
-- الفجوة الواحدة: لا يوجد consume_approval() في Kernel / Job Manager / Executor - مثبت بـ grep
+- الفجوة الواحدة: تم حلها: consume_approval() موجودة في Kernel - كوميت 72efb9c - 3/3 tests passed
 - Kernel:145: DENY: AUTHENTICATED_APPROVAL_NOT_IMPLEMENTED لـ A2/A3
 - verify_approval_binding: لا تتحقق من Signature / TTL / Digest / ALREADY_USED
 - Executor: يمرر دائمًا approved=False + risk=low / reversible=True مفروضة
