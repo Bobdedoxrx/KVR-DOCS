@@ -5,7 +5,15 @@
     "type": "بلاستيك",
     "phone": "01000000000",
     "added_at": 1797203948,
-    "via": "KVR"
+    "via": "KVR",
+    "verified": true,
+    "rating": 4.8,
+    "reviews": 23,
+    "docs": [
+      "سجل تجاري",
+      "بطاقة ضريبية",
+      "فيديو المصنع"
+    ]
   },
   {
     "name": "مصنع الأمل - القاهرة",
@@ -13,6 +21,10 @@
     "type": "مواد غذائية",
     "phone": "01111111111",
     "added_at": 1797203948,
-    "via": "KVR"
+    "via": "KVR",
+    "verified": false,
+    "rating": 0,
+    "reviews": 0,
+    "docs": []
   }
 ]
