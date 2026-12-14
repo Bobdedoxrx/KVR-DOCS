@@ -34,7 +34,7 @@ if __name__ == "__main__":
     # امسح القديم عشان نختبر نضيف
     DB_FILE.write_text("[]", encoding="utf-8")
     (EVIDENCE_DIR / "_consumed.json").unlink(missing_ok=True)
-    f1 = {"name": "مصنع النور - بنها", "city": "بنها", "type": "بلاستيك", "phone": "01000000000"}
+    f1 = {"name": "مصنع النور - الإسكندرية", "city": "الإسكندرية", "type": "بلاستيك", "phone": "01000000000"}
     f2 = {"name": "مصنع الأمل - القاهرة", "city": "القاهرة", "type": "مواد غذائية", "phone": "01111111111"}
     print("Job 1 - مصنع جديد:", add_factory(f1))
     print("Job 2 - مصنع تاني جديد:", add_factory(f2))

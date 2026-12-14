@@ -1,7 +1,7 @@
 [
   {
-    "factory": "مصنع النور - بنها",
-    "factory_city": "بنها",
+    "factory": "مصنع النور - الإسكندرية",
+    "factory_city": "الإسكندرية",
     "factory_type": "بلاستيك",
     "distributor": "موزع القاهرة الكبير",
     "dist_city": "القاهرة",
@@ -10,11 +10,11 @@
     "matched_at": 1797203948
   },
   {
-    "factory": "مصنع النور - بنها",
-    "factory_city": "بنها",
+    "factory": "مصنع النور - الإسكندرية",
+    "factory_city": "الإسكندرية",
     "factory_type": "بلاستيك",
-    "distributor": "موزع بنها الأول",
-    "dist_city": "بنها",
+    "distributor": "موزع الإسكندرية الأول",
+    "dist_city": "الإسكندرية",
     "score": 110,
     "status": "MATCHED",
     "matched_at": 1797203948
@@ -33,8 +33,8 @@
     "factory": "مصنع الأمل - القاهرة",
     "factory_city": "القاهرة",
     "factory_type": "مواد غذائية",
-    "distributor": "موزع بنها الأول",
-    "dist_city": "بنها",
+    "distributor": "موزع الإسكندرية الأول",
+    "dist_city": "الإسكندرية",
     "score": 85,
     "status": "MATCHED",
     "matched_at": 1797203948

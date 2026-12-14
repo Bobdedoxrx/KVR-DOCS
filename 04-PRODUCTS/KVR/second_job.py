@@ -37,12 +37,12 @@ def match_factory_to_distributor():
     facts = _load(FACT_FILE)
     dists = _load(DIST_FILE)
     matches = []
-    # قاعدة الربط: نفس المدينة أو القاهرة تخدم بنها والعكس
+    # قاعدة الربط: نفس المدينة أو القاهرة تخدم الإسكندرية والعكس
     for f in facts:
         for d in dists:
             score = 0
             if f["city"] == d["city"]: score = 100
-            elif {f["city"], d["city"]} <= {"بنها", "القاهرة"}: score = 85
+            elif {f["city"], d["city"]} <= {"الإسكندرية", "القاهرة"}: score = 85
             else: score = 60
             # لو نوع المصنع مناسب للموزع
             if d.get("specialty") in [f["type"], "عام"]:
@@ -54,7 +54,7 @@ def match_factory_to_distributor():
 
 if __name__ == "__main__":
     d1 = {"name": "موزع القاهرة الكبير", "city": "القاهرة", "specialty": "عام", "phone": "01222222222"}
-    d2 = {"name": "موزع بنها الأول", "city": "بنها", "specialty": "بلاستيك", "phone": "01555555555"}
+    d2 = {"name": "موزع الإسكندرية الأول", "city": "الإسكندرية", "specialty": "بلاستيك", "phone": "01555555555"}
     print("Dist 1:", add_distributor(d1))
     print("Dist 2:", add_distributor(d2))
     print("Dist 3 - مكرر:", add_distributor(d1))

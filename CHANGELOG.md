@@ -36,3 +36,7 @@
 - feat: dashboard.py - لوحة تحكم أوفلاين - مصانع + موزعين + مطابقات + أماكن مجانية
 - fix: البوت يفضل شغال بالطريقة القديمة لو Gemini OFFLINE
 - test: Dashboard 4/4 - بدون نت
+
+## v1.7.1 - 14 Dec 2026 - Move Base Benha -> Alexandria
+- change: البداية اتنقلت من بنها للإسكندرية - مصنع النور + موزع الإسكندرية الأول
+- change: البوت - الإسكندرية / Alexandria بدل بنها / Benha
