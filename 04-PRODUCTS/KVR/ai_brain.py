@@ -1,0 +1,25 @@
+import os, json, urllib.request
+
+def ai_understand(text):
+    key = os.getenv("GEMINI_API_KEY", "")
+    # لو مفيش مفتاح، استخدم الفهم البسيط
+    if not key:
+        return None
+    try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={key}"
+        prompt = f"استخرج من رسالة الموزع دي JSON فقط: {{\"city\": \"بنها او القاهرة او القليوبية او الجيزة او null\", \"type\": \"بلاستيك او عام او null\"}} الرسالة: {text}"
+        data = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode()
+        req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            res = json.loads(r.read())
+            txt = res["candidates"][0]["content"]["parts"][0]["text"]
+            # شيل أي ```json
+            txt = txt.replace("```json","").replace("```","").strip()
+            return json.loads(txt)
+    except Exception as e:
+        print("Gemini fallback:", e)
+        return None
+
+if __name__ == "__main__":
+    print(ai_understand("عاوز حد بيعمل جراكن في القليوبية"))
+    print("لو طبع None يبقى مفيش مفتاح وده طبيعي، البوت هيفضل شغال بالطريقة القديمة")

@@ -26,3 +26,8 @@
 - feat: match_factory_to_distributor - 4 مطابقات Score 85-110
 - feat: KVRAT.ai كاملة - Factory + Distributor + Matching
 - docs: README KVRAT.ai + WORKING updated
+
+## v1.6.0 - 14 Dec 2026 - WhatsApp Bot + AI Brain
+- feat: whatsapp_bot.py - محاكاة واتساب كاملة - توكن + 10 أسئلة مجاني + أول 500 مجاني
+- feat: ai_brain.py - Gemini AI يفهم العامية - fallback للفهم البسيط لو مفيش مفتاح
+- test: 3/3 - بنها + القليوبية/جراكن + رقم غريب
