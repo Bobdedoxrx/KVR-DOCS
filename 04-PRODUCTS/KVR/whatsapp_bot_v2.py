@@ -83,10 +83,10 @@ def reply(phone, message):
     user["used_today"] += 1
     if not results:
         if lang == "en":
-            return f"No {typ} factory in {city} yet. We will notify you when one registers."
+            return f"No {typ} factory in {CITIES.get(city, city)} yet. We will notify you when one registers."
         return f"ملقيتش مصنع {typ} في {city} دلوقتي. هبلغك أول ما واحد يتسجل."
     if lang == "en":
-        out = f"Found {len(results)} factory in {city}:\n"
+        out = f"Found {len(results)} factory in {CITIES.get(city, city)}:\n"
         for i, f in enumerate(results, 1):
             en_city = CITIES.get(f["city"], f["city"])
             en_type = TYPES.get(f["type"], f["type"])
