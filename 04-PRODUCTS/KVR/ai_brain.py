@@ -6,11 +6,11 @@ def ai_understand(text):
     if not key:
         return None
     try:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={key}"
         prompt = f"استخرج من رسالة الموزع دي JSON فقط: {{\"city\": \"الإسكندرية او القاهرة او الإسكندرية او الجيزة او null\", \"type\": \"بلاستيك او عام او null\"}} الرسالة: {text}"
         data = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode()
         req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=10) as r:
+        with urllib.request.urlopen(req, timeout=30) as r:
             res = json.loads(r.read())
             txt = res["candidates"][0]["content"]["parts"][0]["text"]
             # شيل أي ```json
