@@ -1,0 +1,3 @@
+Read docs/ARCHITECTURE_LOCK_V1.md first. It is LOCKED and binding.
+Never skip a layer, merge layers, bypass Governance Kernel, or weaken RLS.
+On conflict: stop and report to owner. Do not implement.
